@@ -1,0 +1,22 @@
+2026-05-22 22:18:48
+POST: Array
+(
+    [student_id] => 30009
+    [enrollment_id] => 10018
+    [payment_method] => GCash
+)
+
+FILES: Array
+(
+    [receipt] => Array
+        (
+            [name] => dummy.jpg
+            [full_path] => dummy.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpB7F9.tmp
+            [error] => 0
+            [size] => 18
+        )
+
+)
+
